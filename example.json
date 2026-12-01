@@ -1,0 +1,46 @@
+{
+  "request": {
+    "events": [
+      {
+        "motion": "A",
+        "action": "submit"
+      },
+      {
+        "motion": "A",
+        "action": "carry"
+      },
+      {
+        "motion": "A",
+        "action": "second"
+      },
+      {
+        "motion": "A",
+        "action": "carry"
+      },
+      {
+        "motion": "B",
+        "action": "submit"
+      }
+    ]
+  },
+  "result": {
+    "motions": [
+      {
+        "motion": "A",
+        "status": "carried"
+      },
+      {
+        "motion": "B",
+        "status": "submitted"
+      }
+    ],
+    "issues": [
+      {
+        "event": 2,
+        "motion": "A",
+        "status": "submitted",
+        "action": "carry"
+      }
+    ]
+  }
+}
